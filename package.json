@@ -1,0 +1,13 @@
+{
+  "name": "graduation-hall",
+  "private": true,
+  "version": "1.0.0",
+  "description": "다 같이 걸어다니며 앉을 수 있는 3D 졸업식 강당 (Three.js + Cloudflare)",
+  "scripts": {
+    "dev": "wrangler dev --name graduation-hall --persist-to C:/Users/Public/graduation-hall-dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

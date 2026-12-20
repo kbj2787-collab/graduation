@@ -1,0 +1,7 @@
+node_modules/
+.wrangler/
+.claude/
+.dev.vars*
+.env*
+# 모델 만들 때 쓴 참고 이미지 · 원본 (배포에 필요 없음)
+meshy/

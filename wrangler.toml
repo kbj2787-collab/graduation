@@ -1,0 +1,17 @@
+name = "graduation"
+main = "src/worker.js"
+compatibility_date = "2025-10-01"
+
+# public/ 폴더의 정적 파일(HTML, JS)을 그대로 배포합니다.
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+# 방(room)마다 하나씩 생기는 실시간 서버 (Durable Object)
+[[durable_objects.bindings]]
+name = "AUDITORIUM"
+class_name = "Auditorium"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Auditorium"]
